@@ -1,4 +1,4 @@
-* A collaboration research work within
+A collaboration research work within
 
 ![Cmizer unimap](https://github.com/choojun/cmizer/blob/master/webimages/unimap.png)
 
@@ -16,7 +16,7 @@ School of Computer Sciences, University of Science, Malaysia
 
 Centre for Intelligent Systems Research, Deakin University, Australia
 
-![Cmizer mohe](https://github.com/choojun/cmizer/blob/master/webimages/mohe.png)
+![Cmizer mohe](https://github.com/choojun/cmizer/blob/master/webimages/mohe.jpg)
 
 Ministry of Higher Education, Malaysia
 
