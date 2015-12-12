@@ -1,10 +1,10 @@
-## System Configuration of Cmizer
+## System Configuration
 Cmizer is developed using the Java programming language. The developed application can be executed on multiple operating systems without the need to re-compile the source codes. We have tested Cmizer with a personal computer with 2Gb RAM and 50Mb hard drive space in three types of operating systems, as follows. 
 * Ubuntu 11.04, 12.04 [4] 
 * Fedora 19 [31] 
 * Microsoft Windows XP, 7 
 
-## Open Source of Cmizer
+## Open Source 
 Cmizer uses at least eight open source technologies for its development, as follows. 
 * Apache Log4J [1] 
 * Apache Commons Math [14] 
