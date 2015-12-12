@@ -66,7 +66,7 @@ The main development tasks of Cmizer are carried out by Mr Tan and Mr Lim. Mr Ta
 
 
 ## Award
-# [https://java.net/projects/cmizer/downloads/download/gigif2012.png Bronze Medal] for CIGIF 2012 - The 3rd Cyber International Genius Inventor Fair 2012 in South Korea
+[https://java.net/projects/cmizer/downloads/download/gigif2012.png Bronze Medal] for CIGIF 2012 - The 3rd Cyber International Genius Inventor Fair 2012 in South Korea
 
 
 ## Publication
