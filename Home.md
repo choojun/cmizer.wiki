@@ -103,10 +103,3 @@ The bibtex format is as follows
   }
 ```
 
-
-## References
-See the details at [[References | here]]
-
-
-## Acknowledgment
-See the details at [[Acknowledgment | here]]
