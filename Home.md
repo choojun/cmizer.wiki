@@ -67,11 +67,11 @@ The main development tasks of Cmizer are carried out by Mr Tan and Mr Lim. Mr Ta
 
 
 ## Award
-[https://github.com/choojun/cmizer/blob/master/webimages/gigif2012.png Bronze Medal] for CIGIF 2012 - The 3rd Cyber International Genius Inventor Fair 2012 in South Korea
+[Bronze Medal](https://github.com/choojun/cmizer/blob/master/webimages/gigif2012.png) for CIGIF 2012 - The 3rd Cyber International Genius Inventor Fair 2012 in South Korea
 
 
 ## Release
-Obtain the source code from [https://java.net/projects/cmizer/sources SVN], or download the selected per-built binary from [https://java.net/projects/cmizer/downloads/directory/binary here]. The details of each release are as follows.
+Obtain the selected per-built binary from [here](https://github.com/choojun/cmizer/tree/master/download). The details of each release are as follows.
 
 * ![Cmizer new2](https://github.com/choojun/cmizer/blob/master/webimages/new2.png)
 2013-10-31: version 2.x.5.7
