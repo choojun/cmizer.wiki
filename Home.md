@@ -58,6 +58,7 @@ There are five members in our Cmizer team as follows.
 * Professor Dr. Chee Peng LIM, the academic mentor: lecturer of USM/Deakin. 
 
 ![Cmizer Team](https://github.com/choojun/cmizer/blob/master/webimages/cmizer_team4.png)
+
 Mr Lim, Dr Neoh, Mr Tan, Mr Tey, and Professor Lim (from left to right)
 
 Professor Lim and Dr Neoh are the coordinator cum mentor between academic and industrial organisations. Both of them also act as researchers in contributing state-of-the-art knowledge pertaining to MOEA techniques in this project. Mr Tey is the contributor industrial partner for the development of Cmizer. Together with Myreka staff, he provides useful technical and knowledge support from industrial perspective for the development of Cmizer. 
@@ -66,7 +67,7 @@ The main development tasks of Cmizer are carried out by Mr Tan and Mr Lim. Mr Ta
 
 
 ## Award
-[https://java.net/projects/cmizer/downloads/download/gigif2012.png Bronze Medal] for CIGIF 2012 - The 3rd Cyber International Genius Inventor Fair 2012 in South Korea
+[https://github.com/choojun/cmizer/blob/master/webimages/gigif2012.png Bronze Medal] for CIGIF 2012 - The 3rd Cyber International Genius Inventor Fair 2012 in South Korea
 
 
 ## Release
